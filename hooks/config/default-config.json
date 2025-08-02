@@ -25,7 +25,6 @@
   "messages": {
     "stop": "Task completed",
     "waiting": "Waiting for input",
-    "error": "An error occurred",
     "test": "Testing text to speech"
   }
 }

@@ -25,7 +25,6 @@
   "messages": {
     "stop": "Task completed successfully! 🎉",
     "waiting": "Claude is ready for your next command",
-    "error": "Oops! Something went wrong. Please check the output.",
     "test": "This is an advanced test of the TTS system with caching enabled"
   }
 }

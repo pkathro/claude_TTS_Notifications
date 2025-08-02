@@ -143,7 +143,7 @@ All commands use the format: `/tts <command> [arguments]`
 #### Message Customization
 - `/tts prompt` - Show current notification messages
 - `/tts prompt <type> <message>` - Customize notification text
-  - Types: `stop`, `waiting`, `error`, `test`
+  - Types: `stop`, `waiting`, `test`
 
 #### Cache Management
 - `/tts cache-status` - Show cache statistics and info
@@ -231,7 +231,6 @@ Located at `~/.claude/tts-config.json`:
   "messages": {
     "stop": "Task completed",
     "waiting": "Waiting for input",
-    "error": "An error occurred",
     "test": "Testing text to speech"
   }
 }

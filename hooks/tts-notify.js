@@ -54,7 +54,6 @@ async function loadConfig() {
       messages: {
         stop: "Task completed",
         waiting: "Waiting for input",
-        error: "An error occurred",
         test: "Testing text to speech"
       }
     };
@@ -230,10 +229,9 @@ async function handleCommand(command, args = []) {
         console.log('\n📝 Current prompts:');
         console.log(`  stop: "${config.messages.stop}"`);
         console.log(`  waiting: "${config.messages.waiting}"`);
-        console.log(`  error: "${config.messages.error}"`);
         console.log(`  test: "${config.messages.test}"`);
         console.log('\nUsage: /tts prompt <type> <message>');
-        console.log('Types: stop, waiting, error, test');
+        console.log('Types: stop, waiting, test');
         break;
       }
       
@@ -245,8 +243,8 @@ async function handleCommand(command, args = []) {
         break;
       }
       
-      if (!['stop', 'waiting', 'error', 'test'].includes(promptType)) {
-        console.log('❌ Invalid prompt type. Use: stop, waiting, error, or test');
+      if (!['stop', 'waiting', 'test'].includes(promptType)) {
+        console.log('❌ Invalid prompt type. Use: stop, waiting, or test');
         break;
       }
       
