@@ -8,7 +8,7 @@ A comprehensive Text-to-Speech (TTS) notification system for [Claude Code](https
 
 ## 🚀 Features
 
-- **🔊 Audio Notifications**: Get spoken notifications for task completion, waiting states, and errors
+- **🔊 Audio Notifications**: Get spoken notifications for task completion and waiting states
 - **🎭 Multiple Voice Providers**: Support for Google Cloud TTS (HD & Standard voices) and Windows built-in TTS
 - **💾 Intelligent Caching**: JSON-based caching system reduces Google API calls by up to 90%
 - **⚡ Fast Performance**: Sub-millisecond cache lookups vs 100-2000ms API calls
