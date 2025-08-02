@@ -1,0 +1,31 @@
+{
+  "enabled": true,
+  "providers": {
+    "google": {
+      "enabled": true,
+      "hdVoice": "en-US-Chirp3-HD-Charon",
+      "standardVoice": "en-US-Standard-J",
+      "hdCharacterLimit": 999999,
+      "speakingRate": 1.2,
+      "pitch": 0
+    },
+    "windows": {
+      "enabled": true,
+      "rate": 0,
+      "volume": 100,
+      "voice": ""
+    }
+  },
+  "cache": {
+    "enabled": true,
+    "expirationDays": 7,
+    "maxEntries": 1000,
+    "maxSizeMB": 100
+  },
+  "messages": {
+    "stop": "Task completed",
+    "waiting": "Waiting for input",
+    "error": "An error occurred",
+    "test": "Testing text to speech"
+  }
+}

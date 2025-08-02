@@ -1,0 +1,31 @@
+{
+  "enabled": true,
+  "providers": {
+    "google": {
+      "enabled": true,
+      "hdVoice": "en-US-Chirp3-HD-Charon",
+      "standardVoice": "en-US-Standard-J",
+      "hdCharacterLimit": 999999,
+      "speakingRate": 1.2,
+      "pitch": 0.0
+    },
+    "windows": {
+      "enabled": false,
+      "rate": 0,
+      "volume": 100,
+      "voice": "Microsoft Zira Desktop"
+    }
+  },
+  "cache": {
+    "enabled": true,
+    "expirationDays": 14,
+    "maxEntries": 2000,
+    "maxSizeMB": 200
+  },
+  "messages": {
+    "stop": "Task completed successfully! 🎉",
+    "waiting": "Claude is ready for your next command",
+    "error": "Oops! Something went wrong. Please check the output.",
+    "test": "This is an advanced test of the TTS system with caching enabled"
+  }
+}

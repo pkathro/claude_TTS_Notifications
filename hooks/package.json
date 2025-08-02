@@ -1,0 +1,25 @@
+{
+  "name": "claude-tts-hooks",
+  "version": "1.0.0",
+  "description": "Text-to-speech notification system for Claude Code",
+  "main": "tts-notify.js",
+  "scripts": {
+    "test": "node tts-notify.js command test",
+    "status": "node tts-notify.js command status"
+  },
+  "keywords": [
+    "tts",
+    "text-to-speech",
+    "claude",
+    "hooks"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@google-cloud/text-to-speech": "^5.3.0",
+    "node-notifier": "^10.0.1"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
