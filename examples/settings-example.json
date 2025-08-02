@@ -23,17 +23,6 @@
           }
         ]
       }
-    ],
-    "PostToolUse": [
-      {
-        "matcher": "*",
-        "hooks": [
-          {
-            "type": "command",
-            "command": "node ~/.claude/hooks/post-tool-error-detector.js"
-          }
-        ]
-      }
     ]
   },
   "verbose": true

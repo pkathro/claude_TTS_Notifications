@@ -109,17 +109,6 @@ Add the following to your `~/.claude/settings.json`:
           }
         ]
       }
-    ],
-    "PostToolUse": [
-      {
-        "matcher": "*",
-        "hooks": [
-          {
-            "type": "command",
-            "command": "node ~/.claude/hooks/post-tool-error-detector.js"
-          }
-        ]
-      }
     ]
   }
 }
@@ -280,7 +269,6 @@ claude_TTS_HookAndCommand/
 ├── README.md                      # This file
 ├── hooks/                         # Main TTS system
 │   ├── tts-notify.js             # Main TTS hook and command handler
-│   ├── post-tool-error-detector.js # Error detection hook
 │   ├── package.json              # Node.js dependencies
 │   ├── lib/                      # Core libraries
 │   │   ├── tts-manager.js        # TTS provider management

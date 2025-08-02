@@ -97,8 +97,7 @@ echo Hook configuration to add to settings.json:
 echo {
 echo   "hooks": {
 echo     "Stop": [{"matcher": "*", "hooks": [{"type": "command", "command": "node %HOOKS_DIR%\tts-notify.js stop"}]}],
-echo     "Notification": [{"matcher": "*", "hooks": [{"type": "command", "command": "node %HOOKS_DIR%\tts-notify.js waiting"}]}],
-echo     "PostToolUse": [{"matcher": "*", "hooks": [{"type": "command", "command": "node %HOOKS_DIR%\post-tool-error-detector.js"}]}]
+echo     "Notification": [{"matcher": "*", "hooks": [{"type": "command", "command": "node %HOOKS_DIR%\tts-notify.js waiting"}]}]
 echo   }
 echo }
 echo.
