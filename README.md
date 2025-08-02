@@ -37,8 +37,8 @@ A comprehensive Text-to-Speech (TTS) notification system for [Claude Code](https
 
 1. **Clone the repository**:
    ```bash
-   git clone https://github.com/yourusername/claude_TTS_HookAndCommand.git
-   cd claude_TTS_HookAndCommand
+   git clone https://github.com/yourusername/claude_TTS_Notifications.git
+   cd claude_TTS_Notifications
    ```
 
 2. **Run the installer**:
@@ -264,7 +264,7 @@ Located at `~/.claude/tts-config.json`:
 ## 🏗️ Project Structure
 
 ```
-claude_TTS_HookAndCommand/
+claude_TTS_Notifications/
 ├── README.md                      # This file
 ├── hooks/                         # Main TTS system
 │   ├── tts-notify.js             # Main TTS hook and command handler
@@ -376,9 +376,9 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📞 Support
 
-- **Issues**: [GitHub Issues](https://github.com/yourusername/claude_TTS_HookAndCommand/issues)
-- **Discussions**: [GitHub Discussions](https://github.com/yourusername/claude_TTS_HookAndCommand/discussions)
-- **Documentation**: [Wiki](https://github.com/yourusername/claude_TTS_HookAndCommand/wiki)
+- **Issues**: [GitHub Issues](https://github.com/yourusername/claude_TTS_Notifications/issues)
+- **Discussions**: [GitHub Discussions](https://github.com/yourusername/claude_TTS_Notifications/discussions)
+- **Documentation**: [Wiki](https://github.com/yourusername/claude_TTS_Notifications/wiki)
 
 ---
 

@@ -6,7 +6,7 @@
       "hdVoice": "en-US-Chirp3-HD-Charon",
       "standardVoice": "en-US-Standard-J",
       "hdCharacterLimit": 999999,
-      "speakingRate": 1.2,
+      "speakingRate": 1.0,
       "pitch": 0
     },
     "windows": {
